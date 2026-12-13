@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+.cxx/
+dist/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.iml
+__pycache__/
+.DS_Store
+research/
+keystore/

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">"TetherNcm"</string>
+    <string name="module_description">"在小米设置中切换 RNDIS 和 NCM，防止重复启动共享"</string>
+</resources>
